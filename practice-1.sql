@@ -4,4 +4,4 @@
 -- | 302750   |
 -- +----------+
 
-
+select COUNT(*) from reviews; 
